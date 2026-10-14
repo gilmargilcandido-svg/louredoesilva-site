@@ -49,7 +49,7 @@ A referência atual será reinterpretada em uma linguagem mais refinada e contem
 - **Tipografia:** Cormorant Garamond nos títulos para gravidade editorial e Manrope nos textos para legibilidade digital. Títulos amplos e arejados; texto com largura contida.
 - **Essência da marca:** advocacia estratégica e acolhedora para decisões que exigem segurança jurídica. Personalidade: serena, precisa e respeitosa.
 - **Voz da marca:** direta, calma e humana. Exemplos: “A orientação certa muda o próximo passo.” e “Converse com quem entende a dimensão da sua decisão.”
-- **Wordmark e logo:** monograma geométrico “LS” dentro de um selo de linhas finas, acompanhado de lettering serifado em caixa alta.
+- **Wordmark e logo:** assinatura visível “L & S” acompanhada de “Advogados Associados”, apoiada pelo monograma geométrico dentro de um selo de linhas finas.
 - **Cor de assinatura:** Dourado Firmo `#B68A45`.
 
 ## Conteúdo e SEO
