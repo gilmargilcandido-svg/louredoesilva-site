@@ -2,16 +2,20 @@ const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.primary-nav');
 
 if (menuButton && navigation) {
+  const menuButtonLabel = menuButton.querySelector('.sr-only');
+
   menuButton.addEventListener('click', () => {
     const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
     menuButton.setAttribute('aria-expanded', String(!isOpen));
     navigation.classList.toggle('is-open', !isOpen);
+    if (menuButtonLabel) menuButtonLabel.textContent = isOpen ? 'Abrir menu' : 'Fechar menu';
   });
 
   navigation.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
       menuButton.setAttribute('aria-expanded', 'false');
       navigation.classList.remove('is-open');
+      if (menuButtonLabel) menuButtonLabel.textContent = 'Abrir menu';
     });
   });
 }
@@ -38,7 +42,7 @@ if (form) {
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const revealElements = document.querySelectorAll('.reveal');
-if (reduceMotion) {
+if (reduceMotion || !('IntersectionObserver' in window)) {
   revealElements.forEach((element) => element.classList.add('is-visible'));
 } else {
   const observer = new IntersectionObserver((entries) => {

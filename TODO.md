@@ -1,22 +1,33 @@
 # Entregas
 
 - [x] **Página institucional profissional e responsiva**
-  - Apresenta Louredo & Silva Advogados Associados e a assinatura “Experiência. Respeito. Resultados.” em uma página única com navegação clara, excelente leitura em desktop e mobile e estética sóbria, elegante e contemporânea.
-  - Inclui seções de apresentação, áreas de atuação, método de atendimento, chamada para agendamento e contato.
+  - Apresenta Louredo & Silva Advogados Associados, com assinatura visual L & S e a mensagem “Experiência. Respeito. Resultados.”, em uma página única clara e responsiva.
+  - Inclui apresentação, áreas de atuação, método de atendimento, chamadas para agendamento e contato.
 
 - [x] **Áreas de atuação e conteúdo jurídico claros**
-  - Explica Direito Penal, Assessoria Empresarial e Direito de Família em blocos escaneáveis e úteis, mantendo tom informativo e responsável.
-  - Inclui informações públicas do escritório em Anápolis/GO e CTA contextual para atendimento.
+  - Explica Direito Penal, Assessoria Empresarial e Direito de Família em blocos informativos e responsáveis.
+  - Inclui informações públicas do escritório em Anápolis/GO e CTAs contextuais para atendimento.
+
+- [x] **Conteúdo institucional aprofundado e orientação inicial**
+  - Ampliar as explicações do escritório, dos pilares de atendimento e do que o cliente pode esperar no primeiro contato.
+  - Incluir perguntas frequentes que esclareçam confidencialidade, documentos iniciais e a natureza orientativa do contato inicial.
+
+- [x] **Aba Artigos e conteúdo educativo**
+  - Inserir a aba “Artigos” na navegação e uma seção de leituras introdutórias sobre depoimentos, contratos empresariais e questões de guarda e convivência.
+  - Indicar expressamente que os conteúdos têm finalidade informativa e não substituem análise jurídica individual.
+
+- [x] **Aba Avaliações e depoimentos éticos**
+  - Inserir a aba “Avaliações” e uma seção que explique como consultar avaliações públicas e convidar clientes a deixarem sua experiência no Google.
+  - Não publicar citações, nomes, notas, casos ou resultados fictícios; preservar confidencialidade e reservar o espaço para depoimentos que venham a ser autorizados.
 
 - [x] **Canais de contato e conversão por WhatsApp**
-  - Conecta os CTAs ao WhatsApp público (62) 99246-0853 com texto de início de conversa.
-  - Exibe os telefones (62) 99246-0853 e (62) 99282-8811, o e-mail daniellouredoadvogado@hotmail.com e o endereço R. Firmo de Velasco, nº 1.194 — Setor Central, Anápolis - GO, 75024-010.
-  - Apresenta formulário visual com orientação transparente para continuar o atendimento pelo WhatsApp, sem alegar armazenamento de dados.
+  - Conecta CTAs ao WhatsApp público (62) 99246-0853 com texto de início de conversa.
+  - Exibe telefones, e-mail e endereço e apresenta formulário que leva a conversa ao WhatsApp, sem armazenamento de dados no site.
 
 - [x] **Identidade, acessibilidade e descoberta pública**
-  - Aplica sistema visual institucional com azul-noite, marfim, dourado e tipografia editorial, incluindo monograma autoral e imagem de hero.
-  - Fornece HTML semântico, foco visível, labels acessíveis, suporte a redução de movimento, metatags, `robots.txt`, `sitemap.xml` e `manus-routes.json` para a rota `/`.
+  - Aplica sistema visual institucional com azul-noite, marfim, dourado, monograma L & S e tipografia editorial.
+  - Fornece HTML semântico, foco visível, labels acessíveis, suporte a redução de movimento, metatags, `robots.txt`, `sitemap.xml` e `manus-routes.json`.
 
-- [x] **Prévia e pacote final validados**
-  - A página, o manifesto de rotas e `robots.txt` respondem com HTTP 200; a sintaxe JavaScript foi validada e a prévia foi conferida em desktop e celular.
-  - Os arquivos do projeto estão prontos para registro no repositório do projeto.
+- [x] **Prévia e pacote final atualizados**
+  - Os novos conteúdos, âncoras e arquivos públicos respondem corretamente; a página foi conferida em desktop e celular.
+  - A versão ampliada, com conteúdo progressivo mesmo sem JavaScript, está pronta para registro no repositório do projeto.
