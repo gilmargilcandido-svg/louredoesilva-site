@@ -8,6 +8,7 @@ Entregar um site institucional estático, responsivo e profissional para **Loure
 
 - Assinatura visual **L & S** e identificação institucional completa do escritório nos conteúdos, metadados e contato.
 - Ícones oficiais de Instagram, Facebook e WhatsApp no cabeçalho e rodapé; o WhatsApp deve abrir conversa com o número público +55 62 99246-0853.
+- Assinatura visual textual “L & S Advogados Associados”, sem uso do monograma criado no protótipo.
 - Hero com mensagem principal, proposta de valor e CTA de atendimento.
 - Apresentação institucional aprofundada, pilares de atendimento e diferenciais de condução do caso.
 - Áreas de atuação: Direito Penal, Assessoria Empresarial e Direito de Família, com explicações diretas e pontos de orientação.
@@ -28,7 +29,6 @@ site/
 ├── index.html                 # conteúdo institucional, artigos, avaliações e metadados
 ├── styles.css                 # sistema visual responsivo, componentes e acessibilidade
 ├── script.js                  # menu móvel, formulário e animações de entrada
-├── logo-monogram.svg          # monograma L & S e favicon
 ├── manus-routes.json          # manifesto da rota pública
 ├── robots.txt                 # política de rastreamento
 └── sitemap.xml                # mapa da página pública
@@ -44,13 +44,13 @@ A referência será reinterpretada em uma linguagem mais refinada e contemporân
 - **Princípios centrais:** autoridade sem excessos; leitura tranquila; hierarquia nítida; conversão discreta e contextual.
 - **Filosofia de cor:** azul-noite comunica estabilidade e confidencialidade; marfim aquece o contato humano; o dourado envelhecido acentua momentos de decisão e prestígio sem ostentação.
 - **Paradigma de layout:** narrativa vertical de “margem editorial”, alternando áreas de respiro, colunas assimétricas e faixas integrais; as novas áreas de conteúdo usam cartões editoriais e painéis de leitura, não uma grade genérica.
-- **Elementos de assinatura:** filete dourado vertical, selo circular L & S e sobreposições sutis de linhas topográficas/arquivísticas.
+- **Elementos de assinatura:** filete dourado vertical, selo circular tipográfico L & S e sobreposições sutis de linhas topográficas/arquivísticas.
 - **Interação:** movimentos breves e sóbrios, microtransições em botões e revelação gradual nas seções; os detalhes de artigos e dúvidas usam elementos nativos acessíveis.
 - **Animação:** entrada suave ao rolar, com deslocamento curto e opacidade; o menu móvel abre sem saltos de layout; `prefers-reduced-motion` desabilita efeitos não essenciais.
 - **Tipografia:** Cormorant Garamond nos títulos para gravidade editorial e Manrope nos textos para legibilidade digital. Títulos amplos e arejados; texto com largura contida.
 - **Essência da marca:** advocacia estratégica e acolhedora para decisões que exigem segurança jurídica. Personalidade: serena, precisa e respeitosa.
 - **Voz da marca:** direta, calma e humana. Exemplos: “A orientação certa muda o próximo passo.” e “Converse com quem entende a dimensão da sua decisão.”
-- **Wordmark e logo:** assinatura visível “L & S” acompanhada de “Advogados Associados”, apoiada pelo monograma geométrico dentro de um selo de linhas finas.
+- **Wordmark e logo:** assinatura textual visível “L & S” acompanhada de “Advogados Associados”, sem monograma gráfico.
 - **Cor de assinatura:** Dourado Firmo `#B68A45`.
 
 ## Conteúdo e SEO

@@ -28,8 +28,8 @@ button { cursor: pointer; }
 .site-header { position: absolute; z-index: 10; top: 0; left: 0; width: 100%; color: var(--paper); border-bottom: 1px solid rgba(245,241,232,.2); }
 .header-inner { height: 92px; max-width: 1440px; margin: auto; padding: 0 clamp(24px, 5vw, 76px); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; min-width: max-content; }
-.brand img { width: 42px; height: 42px; }
 .brand-name { display: flex; flex-direction: column; font: 600 25px/.75 var(--serif); letter-spacing: .02em; }
+.brand-mark { display: block; white-space: nowrap; }
 .brand-name i { color: var(--gold-light); font-weight: 500; }
 .brand-name small { margin-top: 7px; color: rgba(245,241,232,.7); font: 700 8px/1.2 var(--sans); letter-spacing: .19em; text-transform: uppercase; }
 .primary-nav { margin-left: auto; display: flex; align-items: center; gap: clamp(20px, 2.3vw, 39px); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }

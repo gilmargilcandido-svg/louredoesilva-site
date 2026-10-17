@@ -27,7 +27,7 @@
   - Exibe ícones oficiais de Instagram, Facebook e WhatsApp no cabeçalho e rodapé; o ícone do WhatsApp direciona para conversa com +55 62 99246-0853.
 
 - [x] **Identidade, acessibilidade e descoberta pública**
-  - Aplica sistema visual institucional com azul-noite, marfim, dourado, monograma L & S e tipografia editorial.
+  - Aplica sistema visual institucional com azul-noite, marfim, dourado, assinatura textual L & S e tipografia editorial, sem o monograma criado no protótipo.
   - Fornece HTML semântico, foco visível, labels acessíveis, suporte a redução de movimento, metatags, `robots.txt`, `sitemap.xml` e `manus-routes.json`.
 
 - [x] **Prévia e pacote final atualizados**
