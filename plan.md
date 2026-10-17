@@ -7,6 +7,7 @@ Entregar um site institucional estático, responsivo e profissional para **Loure
 ## Escopo confirmado
 
 - Assinatura visual **L & S** e identificação institucional completa do escritório nos conteúdos, metadados e contato.
+- Ícones oficiais de Instagram, Facebook e WhatsApp no cabeçalho e rodapé; o WhatsApp deve abrir conversa com o número público +55 62 99246-0853.
 - Hero com mensagem principal, proposta de valor e CTA de atendimento.
 - Apresentação institucional aprofundada, pilares de atendimento e diferenciais de condução do caso.
 - Áreas de atuação: Direito Penal, Assessoria Empresarial e Direito de Família, com explicações diretas e pontos de orientação.

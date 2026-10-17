@@ -24,6 +24,7 @@
 - [x] **Canais de contato e conversão por WhatsApp**
   - Conecta CTAs ao WhatsApp público (62) 99246-0853 com texto de início de conversa.
   - Exibe telefones, e-mail e endereço e apresenta formulário que leva a conversa ao WhatsApp, sem armazenamento de dados no site.
+  - Exibe ícones oficiais de Instagram, Facebook e WhatsApp no cabeçalho e rodapé; o ícone do WhatsApp direciona para conversa com +55 62 99246-0853.
 
 - [x] **Identidade, acessibilidade e descoberta pública**
   - Aplica sistema visual institucional com azul-noite, marfim, dourado, monograma L & S e tipografia editorial.

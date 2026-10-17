@@ -386,3 +386,23 @@ section[id] { scroll-margin-top: 92px; }
   .review-panel.public-review { min-height: 340px; }
   .review-panel.feedback-panel { margin-bottom: 0; }
 }
+
+/* Canais sociais */
+.social-links { display: flex; align-items: center; gap: 8px; }
+.social-link { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid rgba(245,241,232,.3); border-radius: 50%; color: rgba(245,241,232,.78); transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease; }
+.social-link svg { width: 14px; height: 14px; }
+.social-link.instagram svg { fill: none; stroke: currentColor; stroke-width: 1.55; }
+.social-link.facebook svg, .social-link.whatsapp svg { fill: currentColor; }
+.social-link:hover, .social-link:focus-visible { border-color: var(--gold-light); background: var(--gold); color: var(--ink); transform: translateY(-2px); }
+.header-socials { margin-left: 2px; }
+.header-socials .social-link { width: 28px; height: 28px; border-color: rgba(245,241,232,.24); }
+.header-socials .social-link svg { width: 13px; height: 13px; }
+.header-socials .social-link.whatsapp { color: var(--gold-light); }
+.footer-actions { display: flex; align-items: center; gap: 28px; }
+.footer-socials .social-link { border-color: rgba(245,241,232,.26); color: rgba(245,241,232,.72); }
+.footer-socials .social-link.whatsapp { color: var(--gold-light); }
+
+@media (max-width: 720px) {
+  .header-socials { display: none; }
+  .footer-actions { flex-direction: column; align-items: flex-end; gap: 18px; }
+}
