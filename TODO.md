@@ -2,6 +2,7 @@
 
 - [x] **Página institucional profissional e responsiva**
   - Apresenta Louredo & Silva Advogados Associados, com assinatura visual L & S e a mensagem “Experiência. Respeito. Resultados.”, em uma página única clara e responsiva.
+  - Comunica atuação estratégica em âmbito nacional, mantendo Anápolis/GO exclusivamente como sede e endereço do escritório.
   - Inclui apresentação, áreas de atuação, método de atendimento, chamadas para agendamento e contato.
 
 - [x] **Áreas de atuação e conteúdo jurídico claros**

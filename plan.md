@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Entregar um site institucional estático, responsivo e profissional para **Louredo & Silva Advogados Associados**, com assinatura visível **L & S**. O site deve explicar com clareza a forma de atuação do escritório, apresentar suas áreas jurídicas, facilitar o contato por WhatsApp e reforçar a confiança de pessoas e empresas em Anápolis/GO e região.
+Entregar um site institucional estático, responsivo e profissional para **Louredo & Silva Advogados Associados**, com assinatura visível **L & S**. O site deve explicar com clareza a forma de atuação do escritório, apresentar suas áreas jurídicas, facilitar o contato por WhatsApp e reforçar a confiança de pessoas e empresas em todo o território nacional, com sede em Anápolis/GO.
 
 ## Escopo confirmado
 
