@@ -33,3 +33,9 @@
 - [x] **Prévia e pacote final atualizados**
   - Os novos conteúdos, âncoras e arquivos públicos respondem corretamente; a página foi conferida em desktop e celular.
   - A versão ampliada, com conteúdo progressivo mesmo sem JavaScript, está pronta para registro no repositório do projeto.
+
+- [x] **Troca da assistente virtual GEANE (sem publicar)**
+  - Removido o script `https://api.gcjurisvo.com.br/v1/widget/loader.js?site_id=site_uwC0wGEoo63Mf5Jc`, o iframe do widget e o CSS de ajuste do quadro antigo (título GEANE / "Atendimento inicial do escritório").
+  - Inserida apenas a linha `<script src="https://preview.gcjurisvo.com.br/geane/loader.js?site=gs_kuSecC7ykiLUESHYTb9Ys6cq" defer></script>` antes de `</body>`, que cria o botão flutuante "Fale com a GEANE" e o quadro do chat.
+  - O botão flutuante do WhatsApp, que ficava no mesmo canto inferior direito, foi elevado cerca de 70 px (21px → 91px no desktop; 15px → 85px no celular) para não sobrepor.
+  - Nenhum outro texto, cor ou seção do site foi alterado; a alteração fica apenas na prévia, aguardando publicação manual.
