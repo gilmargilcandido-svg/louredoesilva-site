@@ -39,3 +39,7 @@
   - Inserida apenas a linha `<script src="https://preview.gcjurisvo.com.br/geane/loader.js?site=gs_kuSecC7ykiLUESHYTb9Ys6cq" defer></script>` antes de `</body>`, que cria o botão flutuante "Fale com a GEANE" e o quadro do chat.
   - O botão flutuante do WhatsApp, que ficava no mesmo canto inferior direito, foi elevado cerca de 70 px (21px → 91px no desktop; 15px → 85px no celular) para não sobrepor.
   - Nenhum outro texto, cor ou seção do site foi alterado; a alteração fica apenas na prévia, aguardando publicação manual.
+
+- [x] **Ajustes finais da GEANE (sem publicar)**
+  - Botão flutuante fixo do WhatsApp removido do HTML e do CSS (regra `.whatsapp-float` e suas variações), preservando os links de WhatsApp do cabeçalho, da seção de contato, do botão "Falar com um advogado" e do formulário.
+  - Script da GEANE atualizado para `https://preview.gcjurisvo.com.br/geane/loader.js?site=gs_kuSecC7ykiLUESHYTb9Ys6cq&aberto=1`, que abre o quadro automaticamente no computador e mantém apenas o botão no celular.
